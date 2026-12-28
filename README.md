@@ -2,6 +2,8 @@
 
 Portfólio profissional com estudos de caso sobre desenvolvimento de software, dados e automação de processos.
 
+**Site:** https://011godoyy.github.io/portfolio
+
 ## Conteúdo
 
 - apresentação profissional baseada em experiência real;
